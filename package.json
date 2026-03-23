@@ -1,0 +1,16 @@
+{
+  "name": "feishu-doc-markdown",
+  "version": "1.0.0",
+  "description": "将飞书文档转化为脱敏的开源 Markdown 文档",
+  "license": "MIT",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.0"
+  }
+}
